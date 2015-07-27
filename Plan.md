@@ -1,8 +1,8 @@
 # Development plan
 
-* [ ] Organizations
-  * [ ] Logo
-* [ ] Events
+* [x] Organizations
+  * [x] Logo
+* [x] Events
   * [ ] Locations
   * [ ] Deactivation of events (archive)
   * [ ] Non-public events (private)
@@ -13,7 +13,7 @@
   * [ ] Reusable seatmaps
   * [ ] Seating information for printing (sheet per seat)
   * [ ] Printable seatmaps 
-* [ ] Authentcation via Facebook
+* [x] Authentcation via Facebook
 * [ ] Crew management
   * [ ] Application process
 * [ ] Membership management
