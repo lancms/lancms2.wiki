@@ -20,5 +20,5 @@
   * [ ] Export of data
 * [ ] API for…
   * [ ] Compo management system
-  * [ ] Wordpress plugin for "tickets left" 
+  * [ ] Wordpress plugin for "tickets left"
   * [ ] Mailing list syncing
