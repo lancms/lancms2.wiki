@@ -1,7 +1,7 @@
 # Development plan
 
 * [ ] Organizations
-* [ ] Logo
+  * [ ] Logo
 * [ ] Events
   * [ ] Locations
   * [ ] Deactivation of events (archive)
