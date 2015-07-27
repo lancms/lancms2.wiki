@@ -1,3 +1,3 @@
+# LANCMS 2
 
-
-* Development [Plan]
+* [[Development Plan|Plan]]
