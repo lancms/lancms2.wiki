@@ -2,6 +2,7 @@
 
 * [x] Organizations
   * [x] Logo
+  * [ ] Support single-organization installation (don't show organizations list)
 * [x] Events
   * [ ] Locations
   * [ ] Deactivation of events (archive)
